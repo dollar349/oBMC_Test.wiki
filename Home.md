@@ -29,6 +29,75 @@ meta-openbmc-machines/meta-openpower (tree -L 2)
 
 ```
 
+## meta-openpower/common/recipes-phosphor
+```
+meta-openpower/common/recipes-phosphor (tree -L 2)
+├── dbus
+│   ├── openpower-dbus-interfaces.bb
+│   ├── openpower-dbus-interfaces-mapper-config-native.bb
+│   └── phosphor-mapper-config-native%.bbappend
+├── debug
+│   ├── openpower-debug-collector
+│   ├── openpower-debug-collector.bb
+│   └── openpower-debug-collector.inc
+├── flash
+│   ├── openpower-software-manager
+│   └── openpower-software-manager.bb
+├── fsi
+│   ├── op-fsi
+│   └── op-fsi.bb
+├── host
+│   ├── checkstop-monitor
+│   ├── checkstop-monitor.bb
+│   ├── op-host-control
+│   ├── op-proc-control.bb
+│   ├── p9-cfam-override.bb
+│   ├── p9-host-start.bb
+│   └── p9-vcs-workaround.bb
+├── inventory-upload
+│   ├── inventory-upload
+│   └── inventory-upload.bb
+├── ipmi
+│   ├── hostboot-inventory-config
+│   ├── hostboot-inventory-config-native.bb
+│   ├── openpower-ipmi-oem.bb
+│   ├── openpower-ipmi-oem-error-native.bb
+│   ├── openpower-ipmi-oem.inc
+│   ├── openpower-ipmi-oem-sensor-inventory-mrw
+│   ├── openpower-ipmi-oem-sensor-inventory-mrw-native.bb
+│   ├── openpower-ipmi-oem-whitelist
+│   ├── openpower-ipmi-oem-whitelist-native.bb
+│   └── phosphor-logging-error-logs-native.bbappend
+├── logging
+│   └── phosphor-logging.bbappend
+├── occ
+│   ├── openpower-occ-control
+│   ├── openpower-occ-control.bb
+│   ├── openpower-occ-control-config-example-native.bb
+│   ├── openpower-occ-control-config-mrw-native.bb
+│   └── openpower-occ-control.inc
+├── packagegroups
+│   ├── nativesdk-packagegroup-sdk-host.bbappend
+│   ├── packagegroup-obmc-apps.bbappend
+│   ├── packagegroup-obmc-ipmid-providers.bbappend
+│   ├── packagegroup-obmc-ipmi-sensors.bbappend
+│   ├── packagegroup-obmc-phosphor-debugtools.bbappend
+│   └── packagegroup-op-apps.bb
+└── vpd
+    ├── openpower-fru-inventory-example
+    ├── openpower-fru-inventory-example-native.bb
+    ├── openpower-fru-inventory-mrw-native.bb
+    ├── openpower-fru-properties-example
+    ├── openpower-fru-properties-example-native.bb
+    ├── openpower-fru-properties-mrw
+    ├── openpower-fru-properties-mrw-native.bb
+    ├── openpower-fru-vpd
+    ├── openpower-fru-vpd.bb
+    ├── openpower-fru-vpd.inc
+    ├── openpower-fru-vpd-layout
+    └── openpower-fru-vpd-layout-native.bb
+```
+
 ## meta-openpower/conf/machine
 ```
 meta-openpower/conf/machine (tree)
