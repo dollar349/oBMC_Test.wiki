@@ -1,6 +1,6 @@
-## meta-openpower layer
+## meta-openbmc-machines/meta-openpower layer
 ```
-meta-openpower (tree -L 2)
+meta-openbmc-machines/meta-openpower (tree -L 2)
 ├── classes
 │   ├── openpower-fru-vpd.bbclass
 │   └── openpower-occ-control.bbclass
