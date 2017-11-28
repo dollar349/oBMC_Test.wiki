@@ -1,3 +1,8 @@
+## Source Code Type  
+1. Own component  
+1. Own "small program"
+1. Open-Source component that we modify code. 
+
 ## ETA/blueplate-dev
 ```
 blueplate-dev
@@ -10,6 +15,10 @@ blueplate-dev
 ├── getlayers.sh
 ├── openbmc
 │   ├── bitbake -> import-layers/yocto-poky/bitbake
+│   ├── blueplate-src  <=== [ETA/blueplate-src]
+│   │   ├── LM75-PropertiesChanged-example  <=== [Own "small program"]
+│   │   ├── phosphor-ipmi-host  <=== [for example,  Open-Source component that we modify code]
+│   │   └── vertiv-xxxx  <=== [Own component]
 │   ├── build
 │   ├── customrc
 │   ├── documentation -> import-layers/yocto-poky/documentation
@@ -18,7 +27,7 @@ blueplate-dev
 │   ├── meta -> import-layers/yocto-poky/meta
 │   ├── meta-openbmc-bsp
 │   ├── meta-openbmc-machines
-│   │   ├── meta-blueplate-platform  <=== (ETA/meta-blueplate-platform)
+│   │   ├── meta-blueplate-platform  <=== [ETA/meta-blueplate-platform]
 │   │   ├── meta-evb
 │   │   ├── meta-openpower
 │   │   └── meta-x86
