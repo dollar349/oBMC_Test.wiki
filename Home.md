@@ -16,7 +16,8 @@ blueplate-dev
 1. clone **openbmc** from **ETA/openbmc**  
 1. clone openbmc/meta-openbmc-machines/**meta-blueplate-platform** from **ETA/meta-blueplate-platform**  
 1. clone openbmc/**blueplate-src**  from **ETA/blueplate-src**
-
+1. clone openbmc/**blueplate-src/${Own component}**  from **ETA/${Own component}**
+1. clone openbmc/**blueplate-src/${Open-Source}**  from **FOSS/${Open-Source}**
 
 After executing getlayer.sh  
 ```
