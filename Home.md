@@ -1,7 +1,10 @@
 ## Source Code Type  
-1. Own component  
-1. Own "small program"
-1. Open-Source component that we modify code. 
+1. _**Own component**_  
+  If this component can be reused in other project, we can create repository in **ETA/${component name}** for put source code. The recipe commit to **ETA/meta-blueplate-apps**.
+1. _**Own "small program"**_  
+  In development state, we may create some small programs, the source code can be committed to **ETA/blueplate-src/${small program name}** directly. The recipe commit to **ETA/meta-blueplate-apps**.
+1. _**Open-Source component that we modify code.**_ 
+  if we modify open-source frequently, for this open source we can fork to FOSS/${opne-source name} and create a branch include our changes.  
 
 ## ETA/blueplate-dev
 ```
@@ -9,6 +12,12 @@ blueplate-dev
 ├── getlayers.sh
 └── README.md
 ```
+### The tasks for getlayer.sh
+1. clone **openbmc** from **ETA/openbmc**  
+1. clone openbmc/meta-openbmc-machines/**meta-blueplate-platform** from **ETA/meta-blueplate-platform**  
+1. clone openbmc/**blueplate-src**  from **ETA/blueplate-src**
+
+
 After executing getlayer.sh  
 ```
 blueplate-dev
